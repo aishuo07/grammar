@@ -5,6 +5,7 @@ Demo-ready grammar checker with:
 - Flask backend (`POST /check`)
 - LanguageTool NLP engine (grammar + style suggestions)
 - Frontend served by Flask with red highlights + click-to-apply suggestions
+- Separate **React-only frontend** (no backend) with basic rule-based grammar hints
 
 ## Quick start (macOS / zsh)
 
@@ -65,3 +66,23 @@ Windows env var equivalents:
 $env:LT_MODE="public"; py app.py
 $env:LT_MODE="local";  py app.py
 ```
+
+## React-only frontend (no backend)
+
+If you need something that runs **only in the browser** (e.g. school Windows laptop where you can&apos;t run Python servers), use the React app in `frontend/`.
+
+### Run (macOS / Linux / Windows with Node.js)
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Then open the printed `http://localhost:5173` URL in your browser.
+
+This React app:
+
+- Does **not** call any backend or external API.
+- Uses a few **simple JavaScript rules** (common mistakes like `everyday` vs `every day`, basic subject–verb agreement for `go/goes`, missing capitalization, missing end punctuation, etc.).
+- Highlights suspicious text in color and shows short suggestions you can click to apply.

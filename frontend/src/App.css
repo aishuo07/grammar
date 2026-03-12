@@ -1,0 +1,240 @@
+.page {
+  max-width: 1040px;
+  margin: 32px auto 40px;
+  padding: 0 18px 32px;
+  color: #e5e7eb;
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.title {
+  margin: 0 0 6px;
+  font-size: 26px;
+  letter-spacing: 0.03em;
+}
+
+.subtitle {
+  margin: 0;
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+.badge {
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.6);
+  background: radial-gradient(circle at top left, rgba(248, 250, 252, 0.18), rgba(15, 23, 42, 0.5));
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  gap: 14px;
+}
+
+@media (max-width: 880px) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.panel {
+  background: linear-gradient(145deg, rgba(15, 23, 42, 0.96), rgba(30, 64, 175, 0.35));
+  border-radius: 16px;
+  border: 1px solid rgba(148, 163, 184, 0.45);
+  box-shadow: 0 20px 60px rgba(15, 23, 42, 0.7);
+  padding: 14px 14px 16px;
+}
+
+.panel--muted {
+  background: linear-gradient(145deg, rgba(15, 23, 42, 0.94), rgba(30, 64, 175, 0.22));
+}
+
+.panelTitle {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #d1d5db;
+  letter-spacing: 0.02em;
+}
+
+.labelRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+  gap: 8px;
+}
+
+.label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #9ca3af;
+}
+
+.stats {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.pill {
+  padding: 3px 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.7);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+.textarea {
+  width: 100%;
+  min-height: 140px;
+  border-radius: 12px;
+  border: 1px solid rgba(148, 163, 184, 0.7);
+  background: radial-gradient(circle at top left, rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.98));
+  color: #e5e7eb;
+  padding: 10px 11px;
+  font-size: 14px;
+  line-height: 1.45;
+  resize: vertical;
+}
+
+.textarea:focus {
+  outline: none;
+  border-color: rgba(129, 140, 248, 0.9);
+  box-shadow: 0 0 0 1px rgba(129, 140, 248, 0.5), 0 0 0 4px rgba(129, 140, 248, 0.28);
+}
+
+.toolbar {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.btn {
+  border-radius: 999px;
+  border: 1px solid rgba(129, 140, 248, 0.85);
+  background: linear-gradient(135deg, rgba(129, 140, 248, 0.96), rgba(79, 70, 229, 0.96));
+  color: #f9fafb;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 7px 13px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.btnSecondary {
+  border-color: rgba(148, 163, 184, 0.8);
+  background: radial-gradient(circle at top left, rgba(30, 64, 175, 0.14), rgba(15, 23, 42, 0.96));
+  color: #e5e7eb;
+}
+
+.btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.btnIcon {
+  font-size: 14px;
+}
+
+.highlight {
+  min-height: 110px;
+  border-radius: 12px;
+  border: 1px solid rgba(148, 163, 184, 0.7);
+  background: radial-gradient(circle at top left, rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.98));
+  padding: 10px 11px;
+  line-height: 1.7;
+  font-size: 14px;
+  white-space: pre-wrap;
+}
+
+.token {
+  padding: 0 2px;
+  border-radius: 5px;
+  border-bottom: 2px solid rgba(248, 113, 113, 0.95);
+  background: rgba(239, 68, 68, 0.22);
+}
+
+.token--warning {
+  border-bottom-color: rgba(250, 204, 21, 0.95);
+  background: rgba(251, 191, 36, 0.18);
+}
+
+.issues {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.issue {
+  border-radius: 12px;
+  border: 1px solid rgba(148, 163, 184, 0.72);
+  background: radial-gradient(circle at top left, rgba(30, 64, 175, 0.28), rgba(15, 23, 42, 0.96));
+  padding: 9px 10px;
+}
+
+.issueHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.issueMessage {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.issueMeta {
+  font-size: 11px;
+  color: #9ca3af;
+  text-align: right;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.chip {
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.8);
+  background: rgba(17, 24, 39, 0.95);
+  padding: 5px 10px;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.chip:hover {
+  border-color: rgba(129, 140, 248, 0.9);
+}
+
+.footer {
+  margin-top: 16px;
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.footer code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  padding: 2px 6px;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.7);
+  background: rgba(15, 23, 42, 0.9);
+}
