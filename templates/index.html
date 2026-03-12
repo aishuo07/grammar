@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Grammar Checker</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <header class="header">
+        <div>
+          <h1>Grammar Checker</h1>
+          <p class="sub">
+            Powered by LanguageTool (NLP). Type text, click check, then click a suggestion to apply.
+          </p>
+        </div>
+        <div class="badge">Demo-ready</div>
+      </header>
+
+      <section class="card">
+        <label class="label" for="text">Input</label>
+        <textarea id="text" rows="7" spellcheck="false">She go to school everyday</textarea>
+
+        <div class="row">
+          <button id="checkBtn" class="btn" type="button">Check grammar</button>
+          <button id="copyBtn" class="btn btn-secondary" type="button">Copy corrected</button>
+          <div class="meta">
+            <span id="status" class="status">Idle</span>
+            <span id="count" class="count">0 issues</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid">
+        <article class="card">
+          <div class="cardTitle">Highlights</div>
+          <div id="highlight" class="highlight" aria-live="polite"></div>
+        </article>
+
+        <article class="card">
+          <div class="cardTitle">Suggestions</div>
+          <div id="suggestions" class="suggestions"></div>
+        </article>
+      </section>
+
+      <section class="card">
+        <div class="cardTitle">Corrected text</div>
+        <pre id="corrected" class="corrected"></pre>
+      </section>
+
+      <footer class="footer">
+        Backend: Flask · Grammar engine: LanguageTool · Endpoint: <code>POST /check</code>
+      </footer>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
