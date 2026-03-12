@@ -17,6 +17,23 @@ python app.py
 
 Open `http://127.0.0.1:5050` in your browser.
 
+## Quick start (Windows / PowerShell)
+
+```powershell
+py -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+py app.py
+```
+
+Open `http://127.0.0.1:5050` in your browser.
+
+If PowerShell blocks activation:
+
+```powershell
+Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+```
+
 ## API
 
 `POST /check`
@@ -40,4 +57,11 @@ Response includes:
 ```bash
 LT_MODE=public python app.py
 LT_MODE=local python app.py
+```
+
+Windows env var equivalents:
+
+```powershell
+$env:LT_MODE="public"; py app.py
+$env:LT_MODE="local";  py app.py
 ```
